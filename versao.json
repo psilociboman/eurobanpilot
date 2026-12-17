@@ -1,10 +1,10 @@
 {
-  "versao": "0.5.4",
-  "build": 13,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.4/eurobanpilot-0.5.4.apk",
+  "versao": "0.5.6",
+  "build": 15,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.6/eurobanpilot-0.5.6.apk",
   "novidades": [
-    "Mapa de Espanha: troços mais finos (não tapam as cidades) e os nomes das cidades sempre por cima"
+    "Mapa: linhas vermelhas mais finas, na proporção das estradas"
   ],
-  "sha256": "721542ac13ee538befa0ee1e9c0ce7597ae8894625641d16ae30b4a2a51aa90f",
-  "tamanho": 59672779
+  "sha256": "58ed26b7d5653f074a390a3a9b123ff852d1d1a3c7c724be1a301e2ebfbb5b7e",
+  "tamanho": 59672775
 }
