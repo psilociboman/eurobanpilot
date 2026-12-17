@@ -1,10 +1,10 @@
 {
-  "versao": "0.5.8",
-  "build": 17,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.8/eurobanpilot-0.5.8.apk",
+  "versao": "0.6.0",
+  "build": 18,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.6.0/eurobanpilot-0.6.0.apk",
   "novidades": [
-    "O mapa de França e de Portugal faz zoom com dois dedos (toque duplo volta ao mapa inteiro)"
+    "Bélgica: não há proibição de fim de semana; proibido ultrapassar na Flandres (troços com horas e linha no mapa), com chuva, e troços de inverno da Valónia com neve"
   ],
-  "sha256": "0631d3076fd7f589e0745576937cf5e2d08bca48c1664e3acae584d92a6844e6",
-  "tamanho": 59705547
+  "sha256": "632df5da0fb604b2ab276c9a5862f7850b3185e75cb98e32de0495955b778180",
+  "tamanho": 59818088
 }
