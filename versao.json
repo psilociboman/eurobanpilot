@@ -1,10 +1,14 @@
 {
-  "versao": "0.5.1",
-  "build": 10,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.1/eurobanpilot-0.5.1.apk",
+  "versao": "0.5.2",
+  "build": 11,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.2/eurobanpilot-0.5.2.apk",
   "novidades": [
-    "Portugal: a ficha da VCI tem o mapa da zona do Porto, com a VCI a vermelho"
+    "Mapa: linhas mais grossas, mais fáceis de ver no telemóvel",
+    "Imagens dos troços: só o km do início e do fim, e 1 ou 2 cidades grandes para saber onde é",
+    "Lista: a data aparece ao lado de «daqui a X dias»",
+    "Definições: as fontes oficiais numa lista que abre ao tocar",
+    "No topo: «As tuas restrições no mapa»"
   ],
-  "sha256": "175dd067a792dfa570e08991c30c9342989ac381953b7bbc549cde498d1f2e05",
-  "tamanho": 59559387
+  "sha256": "fcbc299d40caae126ca8edd086870d2cbc0e1af35671acd0759d3151294431d9",
+  "tamanho": 59690991
 }
