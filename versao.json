@@ -1,10 +1,10 @@
 {
-  "versao": "0.5.7",
-  "build": 16,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.7/eurobanpilot-0.5.7.apk",
+  "versao": "0.5.8",
+  "build": 17,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.8/eurobanpilot-0.5.8.apk",
   "novidades": [
-    "O logotipo, o nome e «As tuas restrições no mapa» no topo de todos os ecrãs (ficha, mapa de França e Portugal, licença, atualizar)"
+    "O mapa de França e de Portugal faz zoom com dois dedos (toque duplo volta ao mapa inteiro)"
   ],
-  "sha256": "26cf84a7ba3eee8161fd483f8309328085a1d38247180103f72f5a794a11f9c8",
-  "tamanho": 59672779
+  "sha256": "0631d3076fd7f589e0745576937cf5e2d08bca48c1664e3acae584d92a6844e6",
+  "tamanho": 59705547
 }
