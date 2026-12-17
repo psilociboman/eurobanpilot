@@ -1,12 +1,10 @@
 {
-  "versao": "0.5.0",
-  "build": 9,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.0/eurobanpilot-0.5.0.apk",
+  "versao": "0.5.1",
+  "build": 10,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.1/eurobanpilot-0.5.1.apk",
   "novidades": [
-    "Portugal: a proibição da VCI do Porto (dias úteis das 07:00 às 21:00, pesados com 3 ou mais eixos), com as exceções",
-    "Hora certa de cada país: em Portugal as horas aparecem na hora de Portugal (uma hora a menos que Espanha e França)",
-    "Mapa de Portugal com a VCI marcada na cor do estado"
+    "Portugal: a ficha da VCI tem o mapa da zona do Porto, com a VCI a vermelho"
   ],
-  "sha256": "a4a6ae0590373b6661b30e6f82d902b5eed167b019dcb0091e61dc264c6a52f5",
-  "tamanho": 59510818
+  "sha256": "175dd067a792dfa570e08991c30c9342989ac381953b7bbc549cde498d1f2e05",
+  "tamanho": 59559387
 }
