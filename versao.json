@@ -1,14 +1,11 @@
 {
-  "versao": "0.5.2",
-  "build": 11,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.2/eurobanpilot-0.5.2.apk",
+  "versao": "0.5.3",
+  "build": 12,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.3/eurobanpilot-0.5.3.apk",
   "novidades": [
-    "Mapa: linhas mais grossas, mais fáceis de ver no telemóvel",
-    "Imagens dos troços: só o km do início e do fim, e 1 ou 2 cidades grandes para saber onde é",
-    "Lista: a data aparece ao lado de «daqui a X dias»",
-    "Definições: as fontes oficiais numa lista que abre ao tocar",
-    "No topo: «As tuas restrições no mapa»"
+    "Mapa de Espanha: as linhas ficam mesmo grossas com o mapa afastado (antes ficavam finas) e os nomes das cidades sempre legíveis",
+    "Mapas de França e Portugal: autoestradas e cidades grandes"
   ],
-  "sha256": "fcbc299d40caae126ca8edd086870d2cbc0e1af35671acd0759d3151294431d9",
-  "tamanho": 59690991
+  "sha256": "55edfc1a177793cd4ae3caa21ae606614b23a383855fe2e7919b418141965626",
+  "tamanho": 59672779
 }
