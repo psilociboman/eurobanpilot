@@ -1,10 +1,11 @@
 {
-  "versao": "0.7.3",
-  "build": 23,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.7.3/eurobanpilot-0.7.3.apk",
+  "versao": "0.7.4",
+  "build": 24,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.7.4/eurobanpilot-0.7.4.apk",
   "novidades": [
-    "Atualizar pela app: sair do ecrã a meio do download e voltar já não começa outro download nem dá erro"
+    "Mapas de França, Portugal, Bélgica e Reino Unido como o de Espanha: o mapa ocupa o ecrã e o zoom e o arrastar são fáceis",
+    "Reino Unido: «Londres» em vez de «Grande Londres»"
   ],
-  "sha256": "bc07afc906657e3e686002572168e42403622085c9137ec7968515326b17ac4b",
-  "tamanho": 59955105
+  "sha256": "86e447890e77cf3e046fda9c442bb527b18a6b301b6243ea24e34812b9c92766",
+  "tamanho": 59955101
 }
