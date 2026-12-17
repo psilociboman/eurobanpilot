@@ -1,8 +1,8 @@
 {
-  "versao": "0.4.0",
-  "build": 7,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.4.0/eurobanpilot-0.4.0.apk",
+  "versao": "0.4.1",
+  "build": 8,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.4.1/eurobanpilot-0.4.1.apk",
   "novidades": [],
-  "sha256": "f9906fcacb01f0e6b56ff2a2cbffc0c12892ac396cc3fb3cdf2a82e85e46b68a",
+  "sha256": "94279c5c1a265f8e56e8912d6645617b707071eb72d714bae544b572fe93ead7",
   "tamanho": 59489243
 }
