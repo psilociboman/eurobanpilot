@@ -1,10 +1,10 @@
 {
-  "versao": "0.7.0",
-  "build": 20,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.7.0/eurobanpilot-0.7.0.apk",
+  "versao": "0.7.2",
+  "build": 22,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.7.2/eurobanpilot-0.7.2.apk",
   "novidades": [
-    "Reino Unido (Inglaterra e País de Gales): não há proibição de fim de semana; Londres > 18 t à noite e ao fim de semana; faixa da direita proibida nas autoestradas de 3 ou mais faixas"
+    "Mapa de Espanha: tocar num troço abre logo a ficha com a imagem, como nos outros países"
   ],
-  "sha256": "f43a226e8ee94f5667f2d96e170189cbb74730a5d714970b8f523f713ef6b56b",
-  "tamanho": 59833133
+  "sha256": "0cba32f93b6a93fca547a0d5dd985938fb06c65ffa56ecc1938be887d8af7f18",
+  "tamanho": 59938721
 }
