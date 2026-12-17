@@ -1,10 +1,10 @@
 {
-  "versao": "0.5.6",
-  "build": 15,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.6/eurobanpilot-0.5.6.apk",
+  "versao": "0.5.7",
+  "build": 16,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.5.7/eurobanpilot-0.5.7.apk",
   "novidades": [
-    "Mapa: linhas vermelhas mais finas, na proporção das estradas"
+    "O logotipo, o nome e «As tuas restrições no mapa» no topo de todos os ecrãs (ficha, mapa de França e Portugal, licença, atualizar)"
   ],
-  "sha256": "58ed26b7d5653f074a390a3a9b123ff852d1d1a3c7c724be1a301e2ebfbb5b7e",
-  "tamanho": 59672775
+  "sha256": "26cf84a7ba3eee8161fd483f8309328085a1d38247180103f72f5a794a11f9c8",
+  "tamanho": 59672779
 }
