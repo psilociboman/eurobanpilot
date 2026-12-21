@@ -1,11 +1,12 @@
 {
-  "versao": "0.9.1",
-  "build": 28,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.9.1/eurobanpilot-0.9.1.apk",
+  "versao": "0.10.0",
+  "build": 30,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.10.0/eurobanpilot-0.10.0.apk",
   "novidades": [
-    "A lista dos países desliza e já mostra a Itália",
-    "As listas que sobem de baixo ficam acima dos botões do Android"
+    "Suíça: proibido à noite (22–05 h) e aos domingos e feriados, camiões > 3,5 t",
+    "Luxemburgo: domingos e feriados, só em trânsito para França ou para a Alemanha (horas e feriados de cada um)",
+    "A lista só mostra os dias com proibições: fica mais limpa"
   ],
-  "sha256": "8e9dea5eb607485e4133063e88969575ca18c2f7ec3351ab4047c5b0f393cdd5",
-  "tamanho": 60108008
+  "sha256": "48bdb3199ee971de8f352e68289add9647c596f59f5bb660092794d1ca79076d",
+  "tamanho": 60131268
 }
