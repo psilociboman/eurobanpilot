@@ -1,10 +1,11 @@
 {
-  "versao": "0.11.0",
-  "build": 31,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.11.0/eurobanpilot-0.11.0.apk",
+  "versao": "0.12.0",
+  "build": 32,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.12.0/eurobanpilot-0.12.0.apk",
   "novidades": [
-    "Polónia: camiões > 12 t nos feriados (08–22 h), na véspera de alguns (18–22 h) e aos fins de semana nas férias de verão"
+    "Hungria: camiões > 7,5 t ao fim de semana e nos feriados (de 4/11 a 1/3 os Euro 3+ internacionais podem circular)",
+    "Mapas com as estradas principais, não só as autoestradas (Polónia, Hungria e os outros)"
   ],
-  "sha256": "140b178e8597c503708ca4e244ccb03137cbf9255ac4a0cb5ccd5b0e53af941a",
-  "tamanho": 60163789
+  "sha256": "b89d97dfff826fc2dd635e40d8e460033656b4f53f88ebef106ba7ff7186c3e6",
+  "tamanho": 60204066
 }
