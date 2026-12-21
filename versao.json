@@ -1,12 +1,11 @@
 {
-  "versao": "0.9.0",
-  "build": 27,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.9.0/eurobanpilot-0.9.0.apk",
+  "versao": "0.9.1",
+  "build": 28,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.9.1/eurobanpilot-0.9.1.apk",
   "novidades": [
-    "Itália: domingos, feriados e os outros dias do calendário oficial de 2026, fora das localidades",
-    "Itália: o que muda para quem vem ou vai para o estrangeiro",
-    "Num dia ainda sem dados oficiais, a app avisa em vez de dizer «Sem proibições»"
+    "A lista dos países desliza e já mostra a Itália",
+    "As listas que sobem de baixo ficam acima dos botões do Android"
   ],
-  "sha256": "811b7a23c49072ab0566462933b941c63ce15ff616d1e3a6746614efc23a4c8d",
+  "sha256": "8e9dea5eb607485e4133063e88969575ca18c2f7ec3351ab4047c5b0f393cdd5",
   "tamanho": 60108008
 }
