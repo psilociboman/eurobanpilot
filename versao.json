@@ -1,13 +1,12 @@
 {
-  "versao": "0.8.0",
-  "build": 26,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.8.0/eurobanpilot-0.8.0.apk",
+  "versao": "0.9.0",
+  "build": 27,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.9.0/eurobanpilot-0.9.0.apk",
   "novidades": [
-    "Alemanha: domingos e feriados (00–22 h) em todo o país, para 2026 e 2027",
-    "Alemanha: feriados que só contam nalguns estados, com os estados pintados no mapa",
-    "Alemanha: sábados de julho e agosto (07–20 h), com as autoestradas proibidas no mapa",
-    "Londres: o mapa mostra a M25 inteira"
+    "Itália: domingos, feriados e os outros dias do calendário oficial de 2026, fora das localidades",
+    "Itália: o que muda para quem vem ou vai para o estrangeiro",
+    "Num dia ainda sem dados oficiais, a app avisa em vez de dizer «Sem proibições»"
   ],
-  "sha256": "dd7a56e3fdfc67a5f0ceba4e73efd163a9d0b295e84c28aaeb21087886429247",
-  "tamanho": 60088229
+  "sha256": "811b7a23c49072ab0566462933b941c63ce15ff616d1e3a6746614efc23a4c8d",
+  "tamanho": 60108008
 }
