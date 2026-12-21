@@ -1,10 +1,13 @@
 {
-  "versao": "0.7.5",
-  "build": 25,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.7.5/eurobanpilot-0.7.5.apk",
+  "versao": "0.8.0",
+  "build": 26,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.8.0/eurobanpilot-0.8.0.apk",
   "novidades": [
-    "Reino Unido: mapa de Londres na ficha (a zona proibida a vermelho e as estradas principais; toca para fazer zoom)"
+    "Alemanha: domingos e feriados (00–22 h) em todo o país, para 2026 e 2027",
+    "Alemanha: feriados que só contam nalguns estados, com os estados pintados no mapa",
+    "Alemanha: sábados de julho e agosto (07–20 h), com as autoestradas proibidas no mapa",
+    "Londres: o mapa mostra a M25 inteira"
   ],
-  "sha256": "97e9bf163348344edc188e77a9f16b10b97fa5ca9c87cff3340b7e5e3eab0d9c",
-  "tamanho": 60030162
+  "sha256": "dd7a56e3fdfc67a5f0ceba4e73efd163a9d0b295e84c28aaeb21087886429247",
+  "tamanho": 60088229
 }
