@@ -1,12 +1,10 @@
 {
-  "versao": "0.10.0",
-  "build": 30,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.10.0/eurobanpilot-0.10.0.apk",
+  "versao": "0.11.0",
+  "build": 31,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.11.0/eurobanpilot-0.11.0.apk",
   "novidades": [
-    "Suíça: proibido à noite (22–05 h) e aos domingos e feriados, camiões > 3,5 t",
-    "Luxemburgo: domingos e feriados, só em trânsito para França ou para a Alemanha (horas e feriados de cada um)",
-    "A lista só mostra os dias com proibições: fica mais limpa"
+    "Polónia: camiões > 12 t nos feriados (08–22 h), na véspera de alguns (18–22 h) e aos fins de semana nas férias de verão"
   ],
-  "sha256": "48bdb3199ee971de8f352e68289add9647c596f59f5bb660092794d1ca79076d",
-  "tamanho": 60131268
+  "sha256": "140b178e8597c503708ca4e244ccb03137cbf9255ac4a0cb5ccd5b0e53af941a",
+  "tamanho": 60163789
 }
