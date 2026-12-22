@@ -1,11 +1,10 @@
 {
-  "versao": "0.15.0",
-  "build": 35,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.15.0/eurobanpilot-0.15.0.apk",
+  "versao": "0.16.0",
+  "build": 36,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.16.0/eurobanpilot-0.16.0.apk",
   "novidades": [
-    "Irlanda: entra com o aviso (sem proibição geral) e Dublin, onde os camiões com 5 ou mais eixos precisam de autorização na zona dos canais (07–19 h) e em Sandymount (24 h)",
-    "Croácia: o mapa passa a ter as autoestradas e as cidades"
+    "Estónia, Letónia e Lituânia: entram com o aviso de que não há proibição geral para camiões"
   ],
-  "sha256": "aca6fca554cb79f54d25ec3103c3d947444ad20523fa1e190dc1f2ac74b4b9eb",
-  "tamanho": 60516115
+  "sha256": "088e84ebdb7b17d4c7e56023c9bc38ab5725eae1629bb3e41af2aa1ffffe5e25",
+  "tamanho": 60604728
 }
