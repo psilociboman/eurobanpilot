@@ -1,11 +1,11 @@
 {
-  "versao": "0.20.0",
-  "build": 40,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.20.0/eurobanpilot-0.20.0.apk",
+  "versao": "0.23.0",
+  "build": 44,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.23.0/eurobanpilot-0.23.0.apk",
   "novidades": [
-    "Espanha: todas as restrições com imagem (TE-V-7033 desenhada; N-634 por Bilbao em esquema)",
-    "Esquemas na ficha também para a Île-de-France e os Alpes"
+    "Roménia: as 4 estradas proibidas (A2, DN7, DN39 e DN22C) desenhadas a vermelho no mapa, com imagem",
+    "Eslovénia: as 35 estradas da lista desenhadas no mapa (as da costa à parte, para os sábados de verão)"
   ],
-  "sha256": "524c197bbd131166ee48ad534c4c945a7d5052eff2ebe24d03eec0bb02bd2a12",
-  "tamanho": 65193656
+  "sha256": "4f0408993c149458f19a42fa5e08f44ebc6baabb5178c7acd80616cd4b036ab8",
+  "tamanho": 65618006
 }
