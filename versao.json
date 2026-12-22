@@ -1,12 +1,18 @@
 {
-  "versao": "0.28.1",
-  "build": 50,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.28.1/eurobanpilot-0.28.1.apk",
+  "versao": "0.29.0",
+  "build": 52,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.29.0/eurobanpilot-0.29.0.apk",
   "novidades": [
-    "Hora certa em todos os países: a Irlanda tem a hora de Portugal",
-    "Bulgária, Estónia, Finlândia, Grécia, Letónia, Lituânia e Roménia têm uma hora a mais que Espanha",
-    "Na Roménia e em Dublin o «proibido agora» estava errado em uma hora"
+    "Lista: procura por estrada (N-230, AP-7…) em todas as datas do país",
+    "Lista: as proibições de todos os dias num cartão bem à vista, com as estradas e o total de hoje",
+    "Espanha e França: dias, exceções, sentidos e troços em português, com o texto oficial por baixo",
+    "País: botão também no Mapa; a lista tem os últimos usados, ordem alfabética e pesquisa",
+    "Modo escuro: segue o tema do telemóvel, para não encandear à noite",
+    "Catalunha: as exceções das estradas sempre proibidas estavam cortadas; agora vão inteiras",
+    "Mapas: os troços que não estão proibidos agora têm a mesma cor em todos os países",
+    "Mapa de Espanha: o mar enche o ecrã todo",
+    "Lista: com a letra do telemóvel grande, os filtros já não ficam cortados"
   ],
-  "sha256": "58c09fb93d31d9b8b9c51b6f5456fd9c584638810c844ea8c1d31d3efcc7e2a8",
-  "tamanho": 65823637
+  "sha256": "881583dc3de2d7fd331f7b527b60745a045ac608b44adfdf9c12338153c1594c",
+  "tamanho": 66086241
 }
