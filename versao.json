@@ -1,10 +1,10 @@
 {
-  "versao": "0.16.0",
-  "build": 36,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.16.0/eurobanpilot-0.16.0.apk",
+  "versao": "0.17.0",
+  "build": 37,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.17.0/eurobanpilot-0.17.0.apk",
   "novidades": [
-    "Estónia, Letónia e Lituânia: entram com o aviso de que não há proibição geral para camiões"
+    "Reino Unido: entra a Escócia (faixa da direita proibida aos camiões nas autoestradas de 3 ou mais faixas, como em Inglaterra); na Irlanda do Norte essa regra não existe"
   ],
-  "sha256": "088e84ebdb7b17d4c7e56023c9bc38ab5725eae1629bb3e41af2aa1ffffe5e25",
-  "tamanho": 60604728
+  "sha256": "6375cb649d51b65f84f0a33cdda7d7b42ee59a77f1826ca121af29c3077ad951",
+  "tamanho": 60604888
 }
