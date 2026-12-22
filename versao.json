@@ -1,16 +1,11 @@
 {
-  "versao": "0.14.0",
-  "build": 34,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.14.0/eurobanpilot-0.14.0.apk",
+  "versao": "0.15.0",
+  "build": 35,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.15.0/eurobanpilot-0.15.0.apk",
   "novidades": [
-    "Áustria: camiões > 7,5 t em todo o país ao sábado à tarde, domingos e feriados; no Tirol, a noite da A 12 e da B 178 desenhada no mapa (também para os silenciosos) e a proibição setorial",
-    "Croácia: camiões > 7,5 t nas estradas do litoral e da Ístria, desenhadas no mapa (verão ao sábado e domingo, vésperas de feriado), e a D2 de Varaždin aos domingos",
-    "Países Baixos: sem proibição geral ao fim de semana; as proibições de ultrapassar para camiões nas autoestradas desenhadas no mapa (Rijkswaterstaat)",
-    "Eslovénia: camiões > 7,5 t nas 35 estradas da lista (domingos e feriados 08–22 h, sábados de verão; rumo à costa 06–16 h); as estradas por escrito, ainda sem desenho no mapa",
-    "Bulgária e Grécia: entram com um aviso (as proibições são anunciadas semana a semana; confirma antes de viajar)",
-    "Dinamarca, Suécia, Noruega e Finlândia: entram com o aviso de que não há proibição geral para camiões",
-    "Luxemburgo: o mapa passa a ter as estradas nacionais e autoestradas da rede oficial"
+    "Irlanda: entra com o aviso (sem proibição geral) e Dublin, onde os camiões com 5 ou mais eixos precisam de autorização na zona dos canais (07–19 h) e em Sandymount (24 h)",
+    "Croácia: o mapa passa a ter as autoestradas e as cidades"
   ],
-  "sha256": "640d49d78953269946574642ba6fba1d25a6347f9ca14ebc8d25b4ca013602d3",
-  "tamanho": 60505454
+  "sha256": "aca6fca554cb79f54d25ec3103c3d947444ad20523fa1e190dc1f2ac74b4b9eb",
+  "tamanho": 60516115
 }
