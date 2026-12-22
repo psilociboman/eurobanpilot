@@ -1,10 +1,12 @@
 {
-  "versao": "0.26.0",
-  "build": 47,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.26.0/eurobanpilot-0.26.0.apk",
+  "versao": "0.28.0",
+  "build": 49,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.28.0/eurobanpilot-0.28.0.apk",
   "novidades": [
-    "Ecrã da licença: escolhes 3 meses, 6 meses ou 1 ano e vês o preço"
+    "Navarra: proibição nova por causa das obras dos túneis de Belate (N-121-A, NA-1210 e N-121-B), das 06:00 às 22:00",
+    "Só para camiões de 4 ou mais eixos em trânsito, até os túneis reabrirem",
+    "Navarra: faltava a N-121-C, sentido Tarazona, proibida todo o ano a camiões de 4 ou mais eixos em trânsito"
   ],
-  "sha256": "d56277945a0038b3746e3fce39cd8045759d4e1d716eeae174743fa435883caf",
-  "tamanho": 65743396
+  "sha256": "48bff025b629104a9200ebdbd31dcc3b1efeee6fac1c0fe77c1f5cd9248e8dc2",
+  "tamanho": 65823641
 }
