@@ -1,12 +1,12 @@
 {
-  "versao": "0.28.0",
-  "build": 49,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.28.0/eurobanpilot-0.28.0.apk",
+  "versao": "0.28.1",
+  "build": 50,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.28.1/eurobanpilot-0.28.1.apk",
   "novidades": [
-    "Navarra: proibição nova por causa das obras dos túneis de Belate (N-121-A, NA-1210 e N-121-B), das 06:00 às 22:00",
-    "Só para camiões de 4 ou mais eixos em trânsito, até os túneis reabrirem",
-    "Navarra: faltava a N-121-C, sentido Tarazona, proibida todo o ano a camiões de 4 ou mais eixos em trânsito"
+    "Hora certa em todos os países: a Irlanda tem a hora de Portugal",
+    "Bulgária, Estónia, Finlândia, Grécia, Letónia, Lituânia e Roménia têm uma hora a mais que Espanha",
+    "Na Roménia e em Dublin o «proibido agora» estava errado em uma hora"
   ],
-  "sha256": "48bff025b629104a9200ebdbd31dcc3b1efeee6fac1c0fe77c1f5cd9248e8dc2",
-  "tamanho": 65823641
+  "sha256": "58c09fb93d31d9b8b9c51b6f5456fd9c584638810c844ea8c1d31d3efcc7e2a8",
+  "tamanho": 65823637
 }
