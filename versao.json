@@ -1,10 +1,11 @@
 {
-  "versao": "0.17.0",
-  "build": 37,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.17.0/eurobanpilot-0.17.0.apk",
+  "versao": "0.20.0",
+  "build": 40,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.20.0/eurobanpilot-0.20.0.apk",
   "novidades": [
-    "Reino Unido: entra a Escócia (faixa da direita proibida aos camiões nas autoestradas de 3 ou mais faixas, como em Inglaterra); na Irlanda do Norte essa regra não existe"
+    "Espanha: todas as restrições com imagem (TE-V-7033 desenhada; N-634 por Bilbao em esquema)",
+    "Esquemas na ficha também para a Île-de-France e os Alpes"
   ],
-  "sha256": "6375cb649d51b65f84f0a33cdda7d7b42ee59a77f1826ca121af29c3077ad951",
-  "tamanho": 60604888
+  "sha256": "524c197bbd131166ee48ad534c4c945a7d5052eff2ebe24d03eec0bb02bd2a12",
+  "tamanho": 65193656
 }
