@@ -1,10 +1,12 @@
 {
-  "versao": "0.29.4",
-  "build": 56,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.29.4/eurobanpilot-0.29.4.apk",
-  "novidades": [],
-  "sha256": "4294ecc7f67b5258272f4bd63db849f1ba9b52eb75de486fc95c14a92946a64e",
-  "tamanho": 66219385,
+  "versao": "0.30.0",
+  "build": 57,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.30.0/eurobanpilot-0.30.0.apk",
+  "novidades": [
+    "Áustria: os dias de 2027 em que os camiões não podem passar o Brenner (obras na ponte Luegbrücke), para sul e para norte, com as estradas no mapa. O primeiro é sábado, 9 de janeiro."
+  ],
+  "sha256": "f267c5dcbf9f2dd548b1e89dbea7106cf78ffbfc4e6dbce2509f0f214923e2ee",
+  "tamanho": 66277403,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
