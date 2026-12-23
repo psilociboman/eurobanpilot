@@ -1,14 +1,12 @@
 {
-  "versao": "0.30.1",
-  "build": 58,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.30.1/eurobanpilot-0.30.1.apk",
+  "versao": "0.30.2",
+  "build": 59,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.30.2/eurobanpilot-0.30.2.apk",
   "novidades": [
-    "Na ficha de cada proibição, os dias vêm escritos por extenso.",
-    "Brenner: a ficha diz também os outros dias proibidos no mesmo sentido.",
-    "Modo escuro: a barra dos botões do telemóvel já não fica clara."
+    "A página €uroAPPs vê-se melhor: cartão nas Definições e na «Licença», e um atalho na Lista que podes fechar."
   ],
-  "sha256": "39fe527ff35a36a4cd19285d666056a3a3ac44dc14b7589f97377ab7ae5f3663",
-  "tamanho": 66277435,
+  "sha256": "8a030311f0c672d454968ac90ed9250c6b63bce4614b4730fdf790bfdc281110",
+  "tamanho": 66298231,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
