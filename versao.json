@@ -1,14 +1,10 @@
 {
-  "versao": "0.29.2",
-  "build": 54,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.29.2/eurobanpilot-0.29.2.apk",
-  "novidades": [
-    "Licença: já podes pedir pelo WhatsApp",
-    "Licença: já podes enviar o comprovativo do pagamento (foto ou PDF) por email",
-    "Os pedidos por email passam a ir para euroappspt@gmail.com"
-  ],
-  "sha256": "49fad7a5488c22492ef901c560bb78c5875b97ef2cc26196df9a9e3cb11539db",
-  "tamanho": 66202997,
+  "versao": "0.29.3",
+  "build": 55,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.29.3/eurobanpilot-0.29.3.apk",
+  "novidades": [],
+  "sha256": "2bb93c2ac099289b19e6536ebd6fcee4300e5da3ac5e309a00005636b945fc00",
+  "tamanho": 66203001,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
