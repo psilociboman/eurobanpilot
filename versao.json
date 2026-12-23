@@ -1,12 +1,14 @@
 {
-  "versao": "0.29.1",
-  "build": 53,
-  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.29.1/eurobanpilot-0.29.1.apk",
+  "versao": "0.29.2",
+  "build": 54,
+  "link": "https://github.com/psilociboman/eurobanpilot/releases/download/v0.29.2/eurobanpilot-0.29.2.apk",
   "novidades": [
-    "Modo escuro: o logotipo das Definições já se vê e a barra dos botões do telemóvel também fica escura"
+    "Licença: já podes pedir pelo WhatsApp",
+    "Licença: já podes enviar o comprovativo do pagamento (foto ou PDF) por email",
+    "Os pedidos por email passam a ir para euroappspt@gmail.com"
   ],
-  "sha256": "c718373e4e953bcf1c537643f6104fff28e8971c5514b82104f23c8430818fc3",
-  "tamanho": 66086241,
+  "sha256": "49fad7a5488c22492ef901c560bb78c5875b97ef2cc26196df9a9e3cb11539db",
+  "tamanho": 66202997,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
