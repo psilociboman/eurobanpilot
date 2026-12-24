@@ -1,13 +1,13 @@
 {
-  "versao": "0.31.0",
-  "build": 61,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.31.0/eurobanpilot-0.31.0.apk",
+  "versao": "0.31.1",
+  "build": 62,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.31.1/eurobanpilot-0.31.1.apk",
   "novidades": [
-    "Itália: já tem o calendário das proibições de 2027 (81 dias)",
-    "Novos dias em 2027: 2, 4 e 30 de outubro, 4 e 23 de dezembro"
+    "App muito mais pequena: o download fica em menos de metade",
+    "Mapa de Espanha mais rápido a abrir e a aproximar"
   ],
-  "sha256": "7dc939663f9ca72778e0abd9a157612312ebd2f00a44826a0435880624c9a00c",
-  "tamanho": 66380971,
+  "sha256": "5f71096d2f8d8f4fdcae9483ca9c608652c08afc903bf3dc96f7cab68a7266f4",
+  "tamanho": 24721477,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
