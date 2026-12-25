@@ -1,13 +1,13 @@
 {
-  "versao": "0.31.1",
-  "build": 62,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.31.1/eurobanpilot-0.31.1.apk",
+  "versao": "0.31.2",
+  "build": 63,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.31.2/eurobanpilot-0.31.2.apk",
   "novidades": [
-    "App muito mais pequena: o download fica em menos de metade",
-    "Mapa de Espanha mais rápido a abrir e a aproximar"
+    "Hungria: regra nova de inverno, só os Euro VI em transporte internacional podem circular nos dias de proibição",
+    "Hungria: proibição só das 06:00 às 22:00, com as noites livres"
   ],
-  "sha256": "5f71096d2f8d8f4fdcae9483ca9c608652c08afc903bf3dc96f7cab68a7266f4",
-  "tamanho": 24721477,
+  "sha256": "b72527eec15129f56e0ba51208652481af93c3c07dbea8c62d2fb6b1eb22d2a5",
+  "tamanho": 24721113,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
