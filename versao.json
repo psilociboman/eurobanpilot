@@ -1,13 +1,13 @@
 {
-  "versao": "0.33.0",
-  "build": 65,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.33.0/eurobanpilot-0.33.0.apk",
+  "versao": "0.34.0",
+  "build": 66,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.34.0/eurobanpilot-0.34.0.apk",
   "novidades": [
-    "Depois de pedires a licença, o telemóvel avisa-te quando ela chegar, mesmo com a app fechada (se deixares)",
-    "Espanha: mais 4 troços proibidos todos os dias do ano: N-340 (Nules–Oropesa e Torreblanca–Tarragona), N-124 (Briñas–Gimileo) e N-232 (Gimileo–Alfaro)"
+    "Se tens uma licença pedida, a app pergunta se queres ser avisado quando ela chegar",
+    "«Notificações» nas Definições: vês se estão ligadas e podes ligá-las com um toque"
   ],
-  "sha256": "a7c76fc9f4777ce1a5ef84a6bea75f3d169f65e01bdb10f9d2ec41b0293cf74c",
-  "tamanho": 24883085,
+  "sha256": "88bb73813b0453805ed91dc7531a16b054bd927e424bdacfd574d979b6b69eed",
+  "tamanho": 24897369,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
