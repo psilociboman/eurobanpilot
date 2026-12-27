@@ -1,14 +1,15 @@
 {
-  "versao": "0.35.1",
-  "build": 68,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.35.1/eurobanpilot-0.35.1.apk",
+  "versao": "0.36.0",
+  "build": 69,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.36.0/eurobanpilot-0.36.0.apk",
   "novidades": [
-    "A bandeira no topo muda a língua da app: português ou inglês",
-    "[en]",
-    "Tap the flag at the top to change the app language: Portuguese or English"
+    "A app está em mais línguas: escolhe a tua na bandeira, no topo de todos os ecrãs"
   ],
-  "sha256": "a837ba2677c3f884a47c84163e66d3ad970d29c08891dfb971e30abd30f74d5b",
-  "tamanho": 25463433,
+  "sha256": "4b184a9f24133f656e24e02e504de3f192d5a9c576473ea08ea09db5253eadcf",
+  "tamanho": 26163133,
+  "novidades_en": [
+    "The app is now in more languages: pick yours on the flag at the top of every screen"
+  ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
