@@ -1,10 +1,15 @@
 {
-  "versao": "0.36.1",
-  "build": 70,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.36.1/eurobanpilot-0.36.1.apk",
-  "novidades": [],
-  "sha256": "b47eb2f33196f4a6d65ab8c3ac6f21f2a7c240a7cb4dc8040a06d38dbd73b281",
-  "tamanho": 26161481,
+  "versao": "0.37.0",
+  "build": 71,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.37.0/eurobanpilot-0.37.0.apk",
+  "novidades": [
+    "Ao abrir, um ecrã novo mostra o que guardamos, e és tu que escolhes se ajudas com as estatísticas"
+  ],
+  "sha256": "d1cfdf8f273ed259178fdda29bccbec16beaa0e2ae1f46dd2e37aba64ceb15c9",
+  "tamanho": 26212513,
+  "novidades_en": [
+    "When you open the app, a new screen shows what we keep, and you choose whether to help with statistics"
+  ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
