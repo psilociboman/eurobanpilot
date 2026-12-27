@@ -1,13 +1,14 @@
 {
-  "versao": "0.35.0",
-  "build": 67,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.35.0/eurobanpilot-0.35.0.apk",
+  "versao": "0.35.1",
+  "build": 68,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.35.1/eurobanpilot-0.35.1.apk",
   "novidades": [
-    "A app também em inglês: escolhe em «Idioma · Language», nas Definições",
-    "€uroBanPilot is now in English too: Settings (Definições), «Idioma · Language»"
+    "A bandeira no topo muda a língua da app: português ou inglês",
+    "[en]",
+    "Tap the flag at the top to change the app language: Portuguese or English"
   ],
-  "sha256": "3844e0ab1de1217671b6ebf9e0408c34638acf1dd55c49b8608080a943b5f74b",
-  "tamanho": 25455609,
+  "sha256": "a837ba2677c3f884a47c84163e66d3ad970d29c08891dfb971e30abd30f74d5b",
+  "tamanho": 25463433,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
