@@ -1,18 +1,14 @@
 {
-  "versao": "0.39.0",
-  "build": 73,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.39.0/eurobanpilot-0.39.0.apk",
+  "versao": "0.40.0",
+  "build": 74,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.40.0/eurobanpilot-0.40.0.apk",
   "novidades": [
-    "Espanha: as proibições continuam na app em janeiro de 2027, até saírem as regras novas",
-    "Navarra: a proibição dos túneis de Belate mantém-se até reabrirem",
-    "Hungria: a isenção da fronteira até à sede ou à primeira descarga, aos domingos e feriados"
+    "Países Baixos: a ponte Merwede (A27, Gorinchem) está fechada a camiões; aparece na lista e no mapa"
   ],
-  "sha256": "cfee249f0e4934d9681400488444fc0bd56a2d6a44df72735ed10fa0fc7d67ac",
-  "tamanho": 23280901,
+  "sha256": "dc85abea8d1b335713607a8cbf3553db00ef5a8040888f3527d83c2256f366ca",
+  "tamanho": 23296829,
   "novidades_en": [
-    "Spain: the bans stay in the app in January 2027, until the new rules come out",
-    "Navarre: the Belate tunnels ban stays until they reopen",
-    "Hungary: the exemption from the border to your base or first unloading, on Sundays and public holidays"
+    "Netherlands: the Merwede bridge (A27, Gorinchem) is closed to lorries; it is now in the list and on the map"
   ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
