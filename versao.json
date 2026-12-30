@@ -1,14 +1,14 @@
 {
-  "versao": "0.41.0",
-  "build": 75,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.41.0/eurobanpilot-0.41.0.apk",
+  "versao": "0.42.0",
+  "build": 77,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.42.0/eurobanpilot-0.42.0.apk",
   "novidades": [
-    "A app já está em alemão: escolhe a língua na bandeira, no topo de todos os ecrãs"
+    "A licença confirma-se pela internet: liga-te pelo menos uma vez por mês"
   ],
-  "sha256": "47e36c9af9d1ee29d5fba5a45e118d81f45919c901077df8ea753ae2e86e40d2",
-  "tamanho": 23441253,
+  "sha256": "f9b624533300183b19b6cea107c53af0716572ae31ec213eb692467b5c916fd2",
+  "tamanho": 22212361,
   "novidades_en": [
-    "The app is now in German: choose the language with the flag, at the top of every screen"
+    "The licence is confirmed online: connect at least once a month"
   ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
