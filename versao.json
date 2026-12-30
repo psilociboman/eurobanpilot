@@ -1,15 +1,10 @@
 {
-  "versao": "0.42.0",
-  "build": 77,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.42.0/eurobanpilot-0.42.0.apk",
-  "novidades": [
-    "A licença confirma-se pela internet: liga-te pelo menos uma vez por mês"
-  ],
-  "sha256": "f9b624533300183b19b6cea107c53af0716572ae31ec213eb692467b5c916fd2",
-  "tamanho": 22212361,
-  "novidades_en": [
-    "The licence is confirmed online: connect at least once a month"
-  ],
+  "versao": "0.42.1",
+  "build": 78,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.42.1/eurobanpilot-0.42.1.apk",
+  "novidades": [],
+  "sha256": "fc078eb0d9853b1b845ec6ab33076fc24a47b0ef72c7a79d6f105d5eae02df17",
+  "tamanho": 22215045,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
