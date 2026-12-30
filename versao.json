@@ -1,10 +1,19 @@
 {
-  "versao": "0.42.2",
-  "build": 79,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.42.2/eurobanpilot-0.42.2.apk",
-  "novidades": [],
-  "sha256": "55b9a6ff43f4c464eae96fd0d2e05de0940359e2169fd1d18b9ed834f0b193ff",
-  "tamanho": 22214725,
+  "versao": "0.43.0",
+  "build": 80,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.43.0/eurobanpilot-0.43.0.apk",
+  "novidades": [
+    "Encontraste uma falha ou tens uma ideia? Escreve-nos nas Definições: a resposta aparece na app",
+    "Página «Novidades» nas Definições: o que a app faz e o que mudou em cada versão",
+    "Quando sai uma versão nova, o aviso aparece no topo da Lista"
+  ],
+  "sha256": "7607dd62973ea935cbd2a435563bd6e3750cadaaccd63eba271a51d46e727fe5",
+  "tamanho": 22295217,
+  "novidades_en": [
+    "Found a problem or have an idea? Write to us in Settings: the reply appears in the app",
+    "“What's new” page in Settings: what the app does and what changed in each version",
+    "When a new version is out, the notice appears at the top of the List"
+  ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
