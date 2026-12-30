@@ -1,18 +1,14 @@
 {
-  "versao": "0.43.0",
-  "build": 80,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.43.0/eurobanpilot-0.43.0.apk",
+  "versao": "0.43.1",
+  "build": 81,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.43.1/eurobanpilot-0.43.1.apk",
   "novidades": [
-    "Encontraste uma falha ou tens uma ideia? Escreve-nos nas Definições: a resposta aparece na app",
-    "Página «Novidades» nas Definições: o que a app faz e o que mudou em cada versão",
-    "Quando sai uma versão nova, o aviso aparece no topo da Lista"
+    "«Pedir licença» passa a estar logo no início do ecrã Licença"
   ],
-  "sha256": "7607dd62973ea935cbd2a435563bd6e3750cadaaccd63eba271a51d46e727fe5",
-  "tamanho": 22295217,
+  "sha256": "597c910d74e92fc132aca1861c0356e1530e3a049c87a9d4cc4042fbbece5104",
+  "tamanho": 22300665,
   "novidades_en": [
-    "Found a problem or have an idea? Write to us in Settings: the reply appears in the app",
-    "“What's new” page in Settings: what the app does and what changed in each version",
-    "When a new version is out, the notice appears at the top of the List"
+    "“Request licence” is now at the top of the Licence screen"
   ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
