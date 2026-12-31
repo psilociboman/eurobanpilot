@@ -1,14 +1,14 @@
 {
-  "versao": "0.45.1",
-  "build": 84,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.45.1/eurobanpilot-0.45.1.apk",
+  "versao": "0.46.0",
+  "build": 85,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.46.0/eurobanpilot-0.46.0.apk",
   "novidades": [
-    "Em ucraniano, as regras já dizem que a Páscoa e o Pentecostes são os do calendário católico"
+    "A app já está em húngaro: escolhe o idioma na bandeira, no topo de todos os ecrãs"
   ],
-  "sha256": "0826e1ee7840e3f48de47d6be29f0577209dc644fd28ce7a086606cb8a0a2fa2",
-  "tamanho": 22627097,
+  "sha256": "f79db8daa22245849aacc6432444b5c5bfae95047f422da2d27addf70e5f6c91",
+  "tamanho": 22790393,
   "novidades_en": [
-    "In Ukrainian, the rules now say that Easter and Pentecost follow the Catholic calendar"
+    "The app is now in Hungarian: choose the language with the flag, at the top of every screen"
   ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
