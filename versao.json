@@ -1,14 +1,14 @@
 {
-  "versao": "0.43.1",
-  "build": 81,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.43.1/eurobanpilot-0.43.1.apk",
+  "versao": "0.44.0",
+  "build": 82,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.44.0/eurobanpilot-0.44.0.apk",
   "novidades": [
-    "«Pedir licença» passa a estar logo no início do ecrã Licença"
+    "A app já está em ucraniano: escolhe a língua na bandeira, no topo de todos os ecrãs"
   ],
-  "sha256": "597c910d74e92fc132aca1861c0356e1530e3a049c87a9d4cc4042fbbece5104",
-  "tamanho": 22300665,
+  "sha256": "f6a5d032e61ba087ff2f243fcd497483927abf03514c35696a856849ad4fe951",
+  "tamanho": 22467061,
   "novidades_en": [
-    "“Request licence” is now at the top of the Licence screen"
+    "The app is now in Ukrainian: choose the language with the flag, at the top of every screen"
   ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
