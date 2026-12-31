@@ -1,15 +1,10 @@
 {
-  "versao": "0.46.0",
-  "build": 85,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.46.0/eurobanpilot-0.46.0.apk",
-  "novidades": [
-    "A app já está em húngaro: escolhe o idioma na bandeira, no topo de todos os ecrãs"
-  ],
-  "sha256": "f79db8daa22245849aacc6432444b5c5bfae95047f422da2d27addf70e5f6c91",
-  "tamanho": 22790393,
-  "novidades_en": [
-    "The app is now in Hungarian: choose the language with the flag, at the top of every screen"
-  ],
+  "versao": "0.46.1",
+  "build": 86,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.46.1/eurobanpilot-0.46.1.apk",
+  "novidades": [],
+  "sha256": "6f748fe331415893759bd918e8a48df79e8ee4433b5812fc841d02c195000da3",
+  "tamanho": 22793345,
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
 }
