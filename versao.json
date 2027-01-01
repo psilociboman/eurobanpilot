@@ -1,14 +1,14 @@
 {
-  "versao": "0.47.1",
-  "build": 88,
-  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.47.1/eurobanpilot-0.47.1.apk",
+  "versao": "0.50.0",
+  "build": 91,
+  "link": "https://github.com/euroapps/eurobanpilot/releases/download/v0.50.0/eurobanpilot-0.50.0.apk",
   "novidades": [
-    "A app já está em checo: escolhe o idioma na bandeira, no topo de todos os ecrãs"
+    "A app já está em neerlandês, em eslovaco e em lituano: escolhe o idioma na bandeira, no topo de todos os ecrãs"
   ],
-  "sha256": "735747957f919f52680e4aee54fdedc67b240e8d3e4f0b8b3d2af3a217cd0b13",
-  "tamanho": 22934753,
+  "sha256": "beb50bd7cd9500361f0ba6dede59bc9ceb402193cf3c2165de288c32481df7cf",
+  "tamanho": 23396429,
   "novidades_en": [
-    "The app is now in Czech: choose the language with the flag, at the top of every screen"
+    "The app is now in Dutch, Slovak and Lithuanian: choose the language with the flag, at the top of every screen"
   ],
   "whatsapp": "33768524453",
   "email": "euroappspt@gmail.com"
